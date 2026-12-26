@@ -1,0 +1,41 @@
+[DEMO SAMPLE POLICY] - FOR PORTFOLIO DEMONSTRATION ONLY
+Company Name: Acme Enterprise Demo Corp (Fictional)
+Category: Company Rules & WFH
+
+============================================================
+SECTION 1: WORK-FROM-HOME (WFH) & HYBRID POLICY
+============================================================
+
+1. Hybrid Work Model
+In this demo company policy, eligible corporate roles follow a hybrid work schedule: 3 days in-office (Tuesday, Wednesday, Thursday) and 2 days remote (Monday and Friday).
+Exact team schedules may vary based on project requirements and manager approval.
+
+2. Requesting Additional Remote Days
+Employees may request temporary work-from-home days (up to 5 consecutive days per quarter) due to travel, caregiving, or home maintenance by notifying their reporting manager in the Employee Portal at least 48 hours ahead.
+
+3. Remote Work Connectivity & Security
+Employees working remotely must use the company-issued laptop, connect through the corporate VPN, and enable multi-factor authentication (MFA) for all internal applications.
+Working from unsecured public Wi-Fi without VPN is strictly prohibited.
+Employees must remain reachable on Microsoft Teams/Slack and email during core hours (10:30 AM to 4:30 PM).
+
+============================================================
+SECTION 2: COMPANY RULES AND CODE OF CONDUCT
+============================================================
+
+1. Workplace Conduct and Ethics
+All employees must foster a respectful, inclusive, and harassment-free workplace.
+Discrimination, bullying, or harassment of any kind is strictly prohibited and may be reported confidentially to HR.
+
+2. Dress Code
+Office attire is business casual from Monday through Thursday, and smart casual on Fridays.
+Client-facing meetings may require formal business attire as advised by the account manager.
+
+3. IT Security and Company Assets
+Employees are responsible for safeguarding assigned laptops, monitors, and access badges.
+Lost or stolen devices must be reported to IT Support and HR within 2 hours so remote wipe and badge deactivation can be performed.
+Confidential company and customer data must never be uploaded to unauthorized personal cloud drives or unapproved public AI tools.
+
+4. Notice Period and Separation
+Full-time employees who choose to resign must submit formal notice via the Employee Portal.
+The standard notice period in this sample policy is 30 calendar days for probation employees and 60 calendar days for confirmed employees.
+Exit interviews and asset return must be completed prior to receiving final settlement and relieving documents.

@@ -1,0 +1,44 @@
+[DEMO SAMPLE POLICY] - FOR PORTFOLIO DEMONSTRATION ONLY
+Company Name: Acme Enterprise Demo Corp (Fictional)
+Category: Holidays & Onboarding
+
+============================================================
+SECTION 1: COMPANY HOLIDAY CALENDAR (DEMO YEAR 2026)
+============================================================
+
+1. Fixed Public Holidays (Sample List)
+- New Year's Day: January 1
+- Republic / Civic Day: January 26
+- Spring Festival Holiday: March 14
+- International Workers' Day: May 1
+- Independence Day: August 15
+- Founders' & Ethics Day: October 2
+- Autumn Festival / Diwali: November 8
+- Christmas Day: December 25
+
+2. Floating / Optional Holidays
+In addition to the 8 fixed demo holidays listed above, employees may select 2 optional floating holidays per calendar year to observe cultural, religious, or personal celebrations.
+Floating holiday requests should be submitted at least 5 working days in advance through the Employee Portal.
+
+3. Holiday Pay & On-Call Coverage
+When a holiday falls on a Saturday or Sunday, HR may announce an alternate weekday off at the start of the calendar year.
+Employees required to remain on-call during a public holiday receive a compensatory day off (Comp-Off) valid for 60 days.
+
+============================================================
+SECTION 2: RECRUITMENT AND ONBOARDING
+============================================================
+
+1. Pre-Joining Requirements
+New hires must upload scanned copies of government-issued photo ID, educational certificates, previous employment relieving letters, and bank account details to the onboarding portal at least 5 days before joining.
+
+2. Day 1 Orientation & IT Setup
+On Day 1, new employees attend the HR Welcome Orientation covering company values, benefits enrollment, security training, and portal walkthroughs.
+IT distributes laptops, corporate email credentials, VPN access, and building ID badges.
+
+3. Probation Period
+All new full-time hires undergo a 90-day (3-month) probation period.
+During probation, managers conduct 30-day, 60-day, and 90-day check-ins to provide structured feedback and confirm permanent employment status.
+
+4. Employee Referral Program
+Employees can refer qualified candidates through the internal Careers Portal using the candidate's updated resume.
+If the referred candidate is hired and completes 90 days of continuous employment, the referring employee receives a referral bonus in the following payroll cycle (subject to demo eligibility rules).

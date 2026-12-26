@@ -1,0 +1,52 @@
+[DEMO SAMPLE POLICY] - FOR PORTFOLIO DEMONSTRATION ONLY
+Company Name: Acme Enterprise Demo Corp (Fictional)
+Category: Leave & Attendance
+
+============================================================
+SECTION 1: LEAVE POLICIES
+============================================================
+
+1. Casual Leave (CL)
+Full-time employees are entitled to 12 Casual Leave (CL) days per calendar year, accrued at 1 day per month.
+Casual leave is intended for short personal errands or unplanned personal commitments.
+Employees should apply for casual leave at least 2 working days in advance through the Employee Portal whenever possible.
+Unused casual leave cannot be carried forward to the next calendar year and is not encashable.
+
+2. Sick Leave (SL)
+Employees receive 10 paid Sick Leave (SL) days per calendar year.
+If sick leave exceeds 2 consecutive working days, employees must attach a valid medical certificate when submitting or updating the request in the Employee Portal.
+Unused sick leave may be carried forward up to a maximum accumulation of 20 days.
+
+3. Earned / Annual Leave (EL)
+Full-time employees earn 18 Annual / Earned Leave (EL) days per year after completing their probation period.
+Earned leave requests of 3 or more consecutive days should be submitted at least 7 working days in advance for manager approval.
+Up to 10 unused earned leave days may be carried forward into the following calendar year.
+
+4. Parental Leave
+Primary caregivers are eligible for up to 26 weeks of paid maternity leave in accordance with applicable demo policy guidelines.
+Secondary caregivers are eligible for 10 working days of paid paternity leave within 6 months of the child's birth or adoption.
+
+5. How to Apply for Leave
+Step 1: Log in to the Employee HR Portal.
+Step 2: Navigate to Leave Management -> Apply for Leave.
+Step 3: Select leave type, start date, end date, and provide a brief reason.
+Step 4: Submit the request for your reporting manager's approval.
+Step 5: Track approval status via email notification or the portal dashboard.
+
+============================================================
+SECTION 2: ATTENDANCE POLICIES
+============================================================
+
+1. Standard Working Hours
+Standard office hours are Monday through Friday, 9:30 AM to 6:30 PM local time, including a 1-hour lunch break.
+Employees are expected to maintain core collaboration hours between 10:30 AM and 4:30 PM.
+
+2. Clock-In and Grace Period
+All on-site employees must record attendance using the biometric scanner or badge terminal.
+Remote and hybrid employees working from home must check in using the web portal attendance widget.
+A 15-minute grace period is permitted for morning clock-in (up to 9:45 AM).
+More than 3 late arrivals in a calendar month trigger an automated reminder to the employee and reporting manager.
+
+3. Attendance Regularization
+If you forget to clock in or clock out, submit an attendance regularization request in the Employee Portal within 3 working days.
+Manager approval is required for all regularization requests.

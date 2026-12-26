@@ -1,0 +1,48 @@
+[DEMO SAMPLE POLICY] - FOR PORTFOLIO DEMONSTRATION ONLY
+Company Name: Acme Enterprise Demo Corp (Fictional)
+Category: Payroll & Benefits
+
+============================================================
+SECTION 1: SALARY AND PAYROLL
+============================================================
+
+1. Pay Schedule and Payday
+Employee salaries are processed monthly via direct bank transfer.
+Payday is the last working day of every calendar month.
+If the last calendar day falls on a weekend or public holiday, salaries are credited on the preceding working day.
+
+2. Accessing Payslips
+Monthly payslips are published in the Employee Portal under Payroll -> Monthly Payslips within 24 hours of salary disbursement.
+Employees can download password-protected PDF payslips for the current and previous 24 months.
+
+3. Expense Reimbursements
+Approved business travel, internet allowances, and client meal reimbursements must be submitted with itemized receipts before the 20th of each month.
+Approved claims are paid alongside the regular monthly payroll cycle.
+
+4. Overtime and Tax Documents
+Eligible non-exempt roles receive overtime compensation only when pre-approved in writing by a department manager.
+Annual tax summary statements (such as Form 16 or W-2 equivalents) are distributed by the payroll team within statutory timelines each fiscal year.
+
+5. Updating Bank Account Details
+To change your salary bank account, submit a Bank Details Update request through the HR Portal with a cancelled check or bank verification letter.
+Updates submitted after the 18th take effect in the next month's payroll cycle.
+
+============================================================
+SECTION 2: EMPLOYEE BENEFITS
+============================================================
+
+1. Medical & Health Insurance
+All full-time employees are enrolled in the Group Family Floater Health Insurance plan from their date of joining.
+Coverage includes the employee, spouse, and up to two dependent children (sample demo limit: USD $15,000 or INR 5,00,000 equivalent depending on region).
+Dependents may be added during the annual open enrollment window or within 30 days of a qualifying life event (marriage, birth, or adoption).
+
+2. Dental, Vision, and Wellness Allowance
+Employees receive an annual wellness reimbursement covering gym memberships, ergonomic home-office accessories, or preventive health checkups.
+Receipts should be submitted through the Benefits Reimbursement portal before November 30 each year.
+
+3. Retirement & Provident Fund
+Eligible employees participate in the company retirement savings / provident fund matching program as defined in their offer letter.
+Details of employer matching contributions are visible on the monthly payslip.
+
+4. Learning and Certification Support
+Full-time employees are eligible for an annual learning stipend covering approved professional certifications, cloud training, and IBM Watsonx/AI courses subject to manager approval.
